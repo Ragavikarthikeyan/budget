@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 1;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 1000px;
+    margin: 100px auto;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    background: rgba(0,0,0,0.4);
+    border-radius: 15px;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top:0; left:0; right:0;
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    z-index: 2;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.navbar a:hover { color: #00c3ff; }
+
+/* Buttons */
+.btn {
+    background: #00c3ff;
+    padding: 10px 15px;
+    border: none;
+    color: #fff;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.btn:hover { background: #009fd3; }
+
+/* Forms */
+input, select {
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    margin: 5px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid rgba(255,255,255,0.3);
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Chart container */
+.chart-container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .container { margin: 80px 10px; }
+}

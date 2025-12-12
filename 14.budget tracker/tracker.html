@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Budget Tracker - Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image:url('tracker.jpg');">
+<div class="overlay"></div>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="tracker.html">Tracker</a>
+    <a href="reports.html">Reports</a>
+    <a href="about.html">About</a>
+</div>
+
+<div class="container">
+    <h2>Add Income/Expense</h2>
+    <form id="tracker-form">
+        <select id="type">
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+        <input type="text" id="category" placeholder="Category" required>
+        <input type="number" id="amount" placeholder="Amount" required>
+        <button type="submit" class="btn">Add</button>
+    </form>
+
+    <div>
+        <button id="daily-view" class="btn">Daily View</button>
+        <button id="monthly-view" class="btn">Monthly View</button>
+    </div>
+
+    <table id="transaction-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Type</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="chart-container">
+        <canvas id="expenseChart"></canvas>
+    </div>
+</div>
+
+<script src="chart.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
